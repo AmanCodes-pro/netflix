@@ -1,0 +1,190 @@
+ h1{
+    color: red;
+    size: 500xp;
+    font-family: 'Inter', sans-serif;
+    font-size: 50px;
+    font-weight: 600;
+
+}
+body{
+    background-image: url("Moody Netflix Poster Wall.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.aman{
+    color: aliceblue;
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 37px;
+    font-weight: bolder;
+    width: 500%;
+}
+p{
+    color: aliceblue;
+    position: absolute;
+    text-align: center;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: large;
+    font-weight: 200;
+    width: 80%;
+}
+.par{
+    color: aliceblue;
+    position: absolute;
+    text-align: center;
+    top: 67%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: medium;
+    font-weight: 100;
+    width: 80%;
+}
+.email{
+     position: absolute;
+    text-align: left;
+    top: 73%;
+    left: 45%;
+    transform: translate(-50%, -50%);
+    width: 280px;
+    height: 40px;
+    padding: 15px;
+    background: rgba(22, 22, 22, 0.7);
+    border: 1px solid #808080;
+    border-radius: 2px;
+    color: white;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.email::placeholder {
+    color: #b3b3b3;
+}
+.Getstarted{
+      position: absolute;
+    text-align: center;
+    top: 73%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+    width: 150px;
+    height: 38px;
+    padding: 10px;
+    background-color: red;
+    box-sizing: border-box;
+    border: #b3b3b3;
+    color: white;
+    font-weight: bolder;
+}
+.language{
+ position: absolute;
+    text-align: right;
+    top: 5%;
+    left: 85%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 28px;
+    background: rgba(22, 22, 22, 0.7);
+    border: 1px solid white;
+    border-radius: 2px;
+    color: aliceblue;
+    
+}
+.submit{
+     position: absolute;
+    text-align: center;
+    top: 5%;
+    left: 91%;
+    transform: translate(-50%, -50%); 
+    width: 80px;
+    height: 28px;
+    padding: 5px;
+    background-color: red;
+    box-sizing: border-box;
+    border: #b3b3b3;
+    color: white;
+    font-weight: bolder;
+}
+ 
+ @media screen and (max-width: 768px) {
+
+    body {
+        width: 100%;
+        min-height: 100vh;
+        background-position: center;
+        background-size: cover;
+        overflow-x: hidden;
+    }
+
+    .aman {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        font-size: 28px;
+        text-align: center;
+        margin-top: 100px;
+    }
+
+    p {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 90%;
+        margin: 15px auto;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    form {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    form input {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .language {
+        position: relative;
+        margin: 15px;
+    }
+}
+form {
+    flex-direction: column;
+    width: 90%;
+    margin: 20px auto;
+}
+
+@media screen and (max-width: 768px) {
+
+    .language {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        left: auto;
+        margin: 0;
+    }
+
+     
+     input[value="Sign In"] {
+        position: absolute;
+        top: 65px;
+        right: 15px;
+        width: 85px;
+    }
+
+} 
+ 
